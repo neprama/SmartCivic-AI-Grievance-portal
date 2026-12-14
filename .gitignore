@@ -1,0 +1,23 @@
+# Secrets & local config (NEVER upload)
+.env
+data/.auth_secret
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime DB, uploads & extracted CSV (recreated automatically from data.zip)
+data/smartcivic.db
+data/uploads/
+data/Pune_SmartCity_Test_Dataset.csv
+*.crdownload
+
+# OS / Editor
+.DS_Store
+Thumbs.db

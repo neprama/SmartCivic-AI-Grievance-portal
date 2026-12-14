@@ -1,0 +1,41 @@
+{
+  "best_model": "XGBoost",
+  "models_benchmarked": {
+    "XGBoost": {
+      "r2_score": 0.9169,
+      "mae": 1.301,
+      "rmse": 1.641,
+      "spearman_rank_correlation": 0.9563
+    },
+    "RandomForest": {
+      "r2_score": 0.8637,
+      "mae": 1.645,
+      "rmse": 2.101,
+      "spearman_rank_correlation": 0.9304
+    },
+    "GradientBoosting": {
+      "r2_score": 0.9121,
+      "mae": 1.338,
+      "rmse": 1.687,
+      "spearman_rank_correlation": 0.9532
+    }
+  },
+  "feature_columns": [
+    "defect_severity",
+    "p_critical",
+    "dist_hospital_m",
+    "dist_school_m",
+    "dist_transit_m",
+    "traffic_density_score",
+    "weather_risk_score",
+    "complaint_velocity_score",
+    "inherent_hazard",
+    "is_peak_hour",
+    "days_open",
+    "upvotes"
+  ],
+  "train_samples": 1200,
+  "test_samples": 300,
+  "dataset_source": "Pune Smart City IoT Telemetry (103,205 rows) + Multimodal Defect Fusion",
+  "model_file": "smartcivic/cipi_engine/models\\best_cipi_model.joblib"
+}

@@ -1,0 +1,14 @@
+[
+  "defect_severity",
+  "p_critical",
+  "dist_hospital_m",
+  "dist_school_m",
+  "dist_transit_m",
+  "traffic_density_score",
+  "weather_risk_score",
+  "complaint_velocity_score",
+  "inherent_hazard",
+  "is_peak_hour",
+  "days_open",
+  "upvotes"
+]
